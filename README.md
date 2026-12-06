@@ -44,23 +44,7 @@
 
 ---
 
-## 📸 Cuplikan Antarmuka
 
-> *Simpan gambar tangkapan layar aplikasi ke dalam folder `screenshots/` agar tampil otomatis di bawah ini.*
-
-| Halaman Login | Dashboard Operasional |
-| :---: | :---: |
-| ![Login](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) |
-
-| Catat Transaksi Baru | Data Layanan Laundry |
-| :---: | :---: |
-| ![Transaksi](screenshots/transaksi.png) | ![Layanan](screenshots/layanan.png) |
-
-| Rekap Transaksi & Mobile View | Registrasi Akun |
-| :---: | :---: |
-| ![Rekap](screenshots/rekap.png) | ![Register](screenshots/register.png) |
-
----
 
 ## 🚀 Cara Instalasi
 
