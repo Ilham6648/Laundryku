@@ -103,16 +103,4 @@ Aplikasi ini menggunakan 3 tabel utama yang saling berelasi:
 
 ---
 
-## 📸 Tangkapan Layar Aplikasi
 
-| Halaman Login | Halaman Registrasi |
-| :---: | :---: |
-| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) |
-
-| Dashboard Operasional | Data Layanan (CRUD) |
-| :---: | :---: |
-| ![Dashboard](screenshots/dashboard.png) | ![Layanan](screenshots/layanan.png) |
-
-| Catat Transaksi Baru | Rekap Transaksi (Mobile View) |
-| :---: | :---: |
-| ![Transaksi](screenshots/transaksi.png) | ![Rekap Mobile](screenshots/rekap-mobile.png) |
